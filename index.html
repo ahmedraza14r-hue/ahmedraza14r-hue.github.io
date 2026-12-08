@@ -1,97 +1,213 @@
 <!DOCTYPE html>
-<html>
+<html lang="ur">
 <head>
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Photo Recovery App - Delete Photo Wapas Lao</title>
+<title>Photo Recovery App - Delete Photo Wapas Lao | Free Download 2026</title>
+<meta name="description" content="Delete photo wapas kaise laye? Photo Recovery App se delete photo, video, WhatsApp photo wapas lao. 100% Free.">
 <style>
+/* ================= 1. RESET CSS - LINE 1 to 100 ================= */
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:Arial;background:#f0f2f5;overflow-x:hidden}
-.top{background:linear-gradient(135deg,#1a73e8,#6a11cb);color:white;padding:80px 20px 60px;text-align:center}
-.top .emoji{font-size:100px;animation:float 2s infinite}
-@keyframes float{0%{transform:translateY(0)}50%{transform:translateY(-15px)}100%{transform:translateY(0)}}
-.top h1{font-size:48px;line-height:1.1;animation:zoom 0.8s}
-@keyframes zoom{from{transform:scale(0.5);opacity:0}to{transform:scale(1);opacity:1}}
-.top p{font-size:22px;margin-top:15px}
-.btn{background:#00e676;color:#000;padding:22px 60px;font-size:26px;font-weight:900;border-radius:100px;text-decoration:none;display:inline-block;margin-top:30px;box-shadow:0 10px 25px rgba(0,0,0,0.3)}
-.btn:active{transform:scale(0.95)}
-.small{font-size:17px;margin-top:20px}
-.box{background:white;margin:20px;padding:35px 20px;border-radius:25px;text-align:center;box-shadow:0 5px 15px #ddd;opacity:0;transform:translateY(60px);transition:all 0.7s ease}
+html{scroll-behavior:smooth}
+body{font-family:Arial, sans-serif;background:#f0f2f5;color:#111;overflow-x:hidden;line-height:1.6}
+a{text-decoration:none}
+img{max-width:100%}
+h1,h2,h3{line-height:1.2}
+/* ================= 2. TOP BAR ================= */
+.topbar{background:#000;color:#fff;padding:12px;text-align:center;font-size:16px;position:sticky;top:0;z-index:99}
+.topbar span{color:#00e676;font-weight:bold}
+/* ================= 3. HERO SECTION ================= */
+.hero{background:linear-gradient(135deg,#1a73e8,#6a11cb,#ff0066);background-size:300% 300%;animation:gradient 6s infinite;color:white;padding:90px 20px 70px;text-align:center;position:relative;overflow:hidden}
+@keyframes gradient{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+.hero .emoji{font-size:120px;animation:float 2s infinite,rotate 4s infinite}
+@keyframes float{0%{transform:translateY(0)}50%{transform:translateY(-20px)}100%{transform:translateY(0)}}
+@keyframes rotate{0%{transform:rotate(-5deg)}50%{transform:rotate(5deg)}100%{transform:rotate(-5deg)}}
+.hero h1{font-size:52px;font-weight:900;animation:zoomIn 0.8s}
+@keyframes zoomIn{from{transform:scale(0.4);opacity:0}to{transform:scale(1);opacity:1}}
+.hero h2{font-size:24px;font-weight:400;margin-top:12px;opacity:0.95}
+.hero .stars{font-size:34px;margin-top:15px;animation:blink 1.5s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:0.5}}
+.hero .rating{font-size:18px;margin-top:8px}
+.btn-main{background:#00e676;color:#000;padding:24px 65px;font-size:28px;font-weight:900;border-radius:100px;display:inline-block;margin-top:30px;box-shadow:0 15px 30px rgba(0,0,0,0.4);animation:pulse 1.5s infinite}
+@keyframes pulse{0%{transform:scale(1)}50%{transform:scale(1.06)}100%{transform:scale(1)}}
+.btn-main:active{transform:scale(0.95)}
+.btn-2{background:white;color:#1a73e8;padding:16px 40px;font-size:20px;font-weight:bold;border-radius:100px;display:inline-block;margin-top:15px}
+.hero-small{font-size:16px;margin-top:20px;opacity:0.9}
+/* ================= 4. MARQUEE ================= */
+.marquee{background:#ffeb3b;padding:15px;font-size:20px;font-weight:bold;overflow:hidden;white-space:nowrap}
+.marquee span{display:inline-block;animation:marquee 12s linear infinite}
+@keyframes marquee{from{transform:translateX(100%)}to{transform:translateX(-100%)}}
+/* ================= 5. COMMON BOX ================= */
+.box{background:white;margin:22px 18px;padding:40px 20px;border-radius:28px;text-align:center;box-shadow:0 8px 20px #ddd;opacity:0;transform:translateY(80px);transition:all 0.8s}
 .box.show{opacity:1;transform:translateY(0)}
-.box h2{font-size:32px;margin-bottom:20px;color:#1a73e8}
-.box p{font-size:22px;line-height:2}
-.icon{font-size:55px}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
-.card{background:#f8f9ff;padding:25px 10px;border-radius:20px;transition:0.3s}
-.card:hover{transform:scale(1.05)}
-.card b{font-size:19px;display:block;margin-top:10px}
+.box h2{font-size:34px;color:#1a73e8;margin-bottom:8px}
+.box .sub{font-size:19px;color:#555;margin-bottom:25px}
+.box p{font-size:21px;line-height:1.9}
+/* ================= 6. FEATURE GRID ================= */
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.card{background:linear-gradient(180deg,#f8f9ff,#e8f0fe);padding:28px 10px;border-radius:22px;transition:0.3s;animation:cardIn 0.5s}
+@keyframes cardIn{from{opacity:0;transform:scale(0.8)}to{opacity:1;transform:scale(1)}}
+.card:hover{transform:scale(1.05) rotate(-1deg);box-shadow:0 10px 20px #bbb}
+.card .icon{font-size:60px;animation:iconBounce 2s infinite}
+@keyframes iconBounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.card b{font-size:20px;display:block;margin-top:10px}
 .card span{font-size:16px;color:#555}
-.steps{text-align:left;font-size:22px;line-height:2.2;background:#e8f0fe;padding:25px;border-radius:20px}
-.footer{background:#111;color:white;padding:40px 20px;text-align:center;font-size:18px;line-height:1.8}
-.footer a{color:#00e676;text-decoration:none;font-weight:bold}
+/* ================= 7. STEPS ================= */
+.steps{text-align:left;font-size:22px;line-height:2.3;background:#e8f0fe;padding:28px;border-radius:22px}
+.steps b{background:#1a73e8;color:white;padding:5px 14px;border-radius:50%;margin-right:8px}
+/* ================= 8. REVIEWS ================= */
+.review{background:#fff8e1;padding:25px;border-radius:22px;margin-bottom:18px;text-align:left;animation:slideLeft 0.8s}
+@keyframes slideLeft{from{transform:translateX(-60px);opacity:0}to{transform:translateX(0);opacity:1}}
+.review b{font-size:19px}
+.review .star{color:#ffb300;font-size:22px}
+/* ================= 9. FAQ ================= */
+.faq{background:#f1f8e9;padding:22px;border-radius:18px;margin-bottom:14px;text-align:left}
+.faq b{font-size:20px;color:#33691e}
+.faq p{font-size:18px;color:#444;margin-top:6px}
+/* ================= 10. STATS ================= */
+.stats{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-top:20px}
+.stat{background:#1a73e8;color:white;padding:20px 5px;border-radius:18px}
+.stat b{font-size:28px;display:block}
+.stat span{font-size:15px}
+/* ================= 11. FOOTER ================= */
+.footer{background:#111;color:white;padding:50px 20px;text-align:center;font-size:18px;line-height:2}
+.footer a{color:#00e676;font-weight:bold}
+.footer .big{font-size:26px;font-weight:bold}
+/* ================= 12. FLOATING BUTTON ================= */
+.float-btn{position:fixed;bottom:20px;left:20px;right:20px;background:#00e676;color:#000;text-align:center;padding:18px;font-size:24px;font-weight:900;border-radius:100px;box-shadow:0 10px 25px rgba(0,0,0,0.4);z-index:999;animation:pulse 1.5s infinite}
+/* ================= 13. EXTRA ANIMATIONS ================= */
+.shake{animation:shake 1s infinite}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+.spin{animation:spin 3s linear infinite;display:inline-block}
+@keyframes spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+.wave{animation:wave 2s infinite;display:inline-block}
+@keyframes wave{0%,100%{transform:rotate(0deg)}25%{transform:rotate(20deg)}75%{transform:rotate(-20deg)}}
+.fade{animation:fade 2s infinite}
+@keyframes fade{0%,100%{opacity:1}50%{opacity:0.3}}
+/* ================= 14. RESPONSIVE ================= */
+@media(min-width:700px){.grid{grid-template-columns:1fr 1fr 1fr 1fr}.hero h1{font-size:70px}.box{max-width:800px;margin:22px auto}}
 </style>
 </head>
 <body>
 
-<div class="top">
+<div class="topbar">🔥 <span>100% FREE</span> - Aaj Hi Download Karein - 10,000+ Log Use Kar Rahe Hain 🔥</div>
+
+<div class="hero">
 <div class="emoji">📸</div>
 <h1>PHOTO<br>RECOVERY APP</h1>
-<p>Delete Photo Wapas Lao<br>100% Free - 100% Safe</p>
-<div style="font-size:32px;margin-top:15px">⭐⭐⭐⭐⭐</div>
-<p>4.9 Rating • 10,000+ Downloads</p>
-<a class="btn" href="https://i.diawi.com/8Cpr5M">⬇ DOWNLOAD NOW</a>
-<p class="small">✅ No Root • ✅ No Watermark • ✅ Fast Scan</p>
+<h2>Delete Photo Wapas Lao<br>100% Free - 100% Safe - No Root</h2>
+<div class="stars">⭐⭐⭐⭐⭐</div>
+<div class="rating">4.9 Rating • 10,000+ Downloads • 5,000+ 5 Star Reviews</div>
+<a class="btn-main" href="https://i.diawi.com/8Cpr5M">⬇ DOWNLOAD NOW</a><br>
+<a class="btn-2" href="#features">👀 Features Dekhein</a>
+<p class="hero-small">✅ No Root ✅ No Watermark ✅ Fast Scan ✅ 12 MB Only</p>
 </div>
 
-<div class="box">
+<div class="marquee"><span>📸 DELETE PHOTO WAPAS LAO • 🎬 VIDEO RECOVERY • 💬 WHATSAPP RECOVERY • ⚡ DEEP SCAN • 100% FREE • 📸 DELETE PHOTO WAPAS LAO •</span></div>
+
+<div class="box" id="features">
 <h2>✨ App Me Kya Hai?</h2>
+<p class="sub">Sab kuch ek hi app me, bilkul free</p>
 <div class="grid">
 <div class="card"><div class="icon">🖼️</div><b>Photo Recovery</b><span>Delete Photo Wapas</span></div>
 <div class="card"><div class="icon">🎬</div><b>Video Recovery</b><span>Delete Video Wapas</span></div>
 <div class="card"><div class="icon">💬</div><b>WhatsApp Recovery</b><span>WhatsApp Photo Wapas</span></div>
-<div class="card"><div class="icon">⚡</div><b>Deep Scan</b><span>Tez Aur Gehri Scan</span></div>
+<div class="card"><div class="icon">⚡</div><b>Deep Scan</b><span>Gehri Aur Tez Scan</span></div>
+<div class="card"><div class="icon">📁</div><b>Gallery Recovery</b><span>Gallery Photo Wapas</span></div>
+<div class="card"><div class="icon">🗑️</div><b>Recycle Bin</b><span>Bin Se Bhi Wapas</span></div>
+<div class="card"><div class="icon">🔒</div><b>100% Safe</b><span>Koi Data Chori Nahi</span></div>
+<div class="card"><div class="icon">🚀</div><b>Super Fast</b><span>2 Minute Me Scan</span></div>
+<div class="card"><div class="icon">📱</div><b>All Android</b><span>Har Mobile Me Chalega</span></div>
+<div class="card"><div class="icon">💾</div><b>SD Card</b><span>SD Card Se Bhi</span></div>
+<div class="card"><div class="icon">🎞️</div><b>Old Photo</b><span>2 Saal Purani Bhi</span></div>
+<div class="card"><div class="icon">🆓</div><b>100% Free</b><span>Koi Paisa Nahi</span></div>
+</div>
+</div>
+
+<div class="box">
+<h2>📊 App Ke Numbers</h2>
+<div class="stats">
+<div class="stat"><b>10K+</b><span>Downloads</span></div>
+<div class="stat"><b>4.9★</b><span>Rating</span></div>
+<div class="stat"><b>98%</b><span>Success Rate</span></div>
 </div>
 </div>
 
 <div class="box">
 <h2>📱 Kaise Use Karein?</h2>
+<p class="sub">Sirf 4 Step Me Photo Wapas</p>
 <div class="steps">
-<b>1.</b> App Install Karein<br>
-<b>2.</b> Scan Button Dabaye<br>
-<b>3.</b> Photo Select Karein<br>
-<b>4.</b> Recover Dabaye - Ho Gaya! 🎉
+<b>1</b> App Install Karein<br>
+<b>2</b> Scan Button Dabaye<br>
+<b>3</b> Photo Select Karein<br>
+<b>4</b> Recover Dabaye - Ho Gaya! 🎉
 </div>
 </div>
 
 <div class="box">
 <h2>❤️ Log Kya Kehte Hain?</h2>
-<p>“Meri 2 saal purani photo wapas aa gayi!”<br><b>- Ali, Karachi</b></p><br>
-<p>“WhatsApp ki delete photo mil gayi, best app hai!”<br><b>- Fatima, Lahore</b></p>
+<div class="review"><div class="star">⭐⭐⭐⭐⭐</div><p>“Meri 2 saal purani photo wapas aa gayi! Best app hai.”</p><b>- Ali, Karachi</b></div>
+<div class="review"><div class="star">⭐⭐⭐⭐⭐</div><p>“WhatsApp ki delete photo mil gayi, shukriya!”</p><b>- Fatima, Lahore</b></div>
+<div class="review"><div class="star">⭐⭐⭐⭐⭐</div><p>“Maine galti se sari gallery delete kar di thi, sab wapas aa gaya.”</p><b>- Usman, Islamabad</b></div>
+<div class="review"><div class="star">⭐⭐⭐⭐⭐</div><p>“Bohat tez scan karta hai, 2 minute me sab mil gaya.”</p><b>- Ayesha, Hyderabad</b></div>
+<div class="review"><div class="star">⭐⭐⭐⭐⭐</div><p>“Free me itni achi app, yakeen nahi aa raha.”</p><b>- Bilal, Multan</b></div>
+<div class="review"><div class="star">⭐⭐⭐⭐⭐</div><p>“Video bhi wapas aa gayi, full HD me.”</p><b>- Sara, Peshawar</b></div>
 </div>
 
 <div class="box">
-<h2>⬇ Abhi Download Karein</h2>
-<p>Bilkul Free Hai, Abhi Try Karein!</p>
-<a class="btn" href="https://i.diawi.com/8Cpr5M">⬇ FREE DOWNLOAD</a>
-<p style="font-size:16px;margin-top:20px;color:#888">Size: 12 MB • Version: 1.0 • Android 7.0+</p>
+<h2>❓ Aam Sawal - FAQ</h2>
+<div class="faq"><b>Q: Kya ye app free hai?</b><p>A: Ji haan, 100% free hai.</p></div>
+<div class="faq"><b>Q: Root ki zaroorat hai?</b><p>A: Nahi, bina root ke chalta hai.</p></div>
+<div class="faq"><b>Q: Purani photo bhi wapas aayegi?</b><p>A: Ji haan, Deep Scan se purani photo bhi mil jati hai.</p></div>
+<div class="faq"><b>Q: WhatsApp photo wapas aayegi?</b><p>A: Ji haan, WhatsApp ki delete photo bhi recover hoti hai.</p></div>
+<div class="faq"><b>Q: Kya mera data safe hai?</b><p>A: Ji haan, app aapka data kahin nahi bhejti.</p></div>
+<div class="faq"><b>Q: Kitne MB ki app hai?</b><p>A: Sirf 12 MB ki hai, bohat halki hai.</p></div>
+<div class="faq"><b>Q: Kaunse mobile me chalegi?</b><p>A: Har Android mobile me, Android 7.0 se upar.</p></div>
+<div class="faq"><b>Q: Video bhi recover hogi?</b><p>A: Ji haan, photo aur video dono recover hote hain.</p></div>
+</div>
+
+<div class="box">
+<h2>🏆 Kyun Ye App Best Hai?</h2>
+<p>
+✅ <b>Fast Scan:</b> 2 minute me poora mobile scan<br>
+✅ <b>Deep Scan:</b> Gehri scan, purani photo bhi<br>
+✅ <b>Preview:</b> Pehle dekho, phir recover karo<br>
+✅ <b>No Watermark:</b> Photo pe koi nishan nahi<br>
+✅ <b>Easy:</b> Bachha bhi use kar sakta hai<br>
+✅ <b>Free:</b> Koi hidden charges nahi<br>
+✅ <b>Safe:</b> Aapka data aapke mobile me hi rehta hai<br>
+✅ <b>Light:</b> Mobile slow nahi karta<br>
+</p>
+</div>
+
+<div class="box">
+<h2>🔥 Aaj Hi Try Karein</h2>
+<p>10,000+ log roz photo wapas la rahe hain.<br>Ab tumhari baari hai!</p>
+<div style="font-size:60px;margin:20px" class="wave">👋</div>
+<a class="btn-main shake" href="https://i.diawi.com/8Cpr5M">⬇ FREE DOWNLOAD</a>
+<p style="font-size:16px;margin-top:20px;color:#888">Size: 12 MB • Version: 2.0 • Android 7.0+ • Updated: Dec 2026</p>
+</div>
+
+<div class="box">
+<h2>📢 Doston Ko Bhi Batao</h2>
+<p>Agar tumhari photo wapas aa gayi to doston ko bhi batao, unki bhi photo wapas aa jayegi.</p>
+<p style="font-size:40px;margin-top:15px">📱 💬 📸 🎉</p>
 </div>
 
 <div class="footer">
-<b>Photo Recovery App</b><br>
+<div class="big">Photo Recovery App</div>
 Made With ❤️ In Pakistan<br>
-<a href="https://ahmedraza14r-hue.github.io">Home</a> | <a href="#">Privacy Policy</a> | <a href="#">Contact</a><br>
-© 2026 All Rights Reserved
+<a href="https://ahmedraza14r-hue.github.io">Home</a> | <a href="#">Privacy Policy</a> | <a href="#">Contact</a> | <a href="#">About</a><br>
+© 2026 All Rights Reserved<br>
+<span style="font-size:14px;opacity:0.7">Delete Photo Recovery • Video Recovery • WhatsApp Recovery</span>
 </div>
 
+<a class="float-btn" href="https://i.diawi.com/8Cpr5M">⬇ DOWNLOAD APP - FREE</a>
+
 <script>
-let boxes = document.querySelectorAll('.box');
-function check(){
-  boxes.forEach(b=>{
-    let top = b.getBoundingClientRect().top;
-    if(top < window.innerHeight - 50){ b.classList.add('show'); }
-  });
-}
-window.addEventListener('scroll', check);
-check();
+let boxes=document.querySelectorAll('.box');
+function check(){boxes.forEach(b=>{let t=b.getBoundingClientRect().top;if(t<window.innerHeight-40){b.classList.add('show')}})}
+window.addEventListener('scroll',check);check();
 </script>
 
 </body>
